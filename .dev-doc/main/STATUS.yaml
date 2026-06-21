@@ -1,0 +1,10 @@
+name: make-tree
+phase: DONE
+mode: mvp
+exec_mode: step
+docs:
+  - docs/structure.md
+  - docs/decisions.md
+  - docs/usage.md
+updated: "2026-06-21 00:15"
+started: "2026-06-20 23:44"
